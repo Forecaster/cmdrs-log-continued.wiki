@@ -5,3 +5,6 @@
 * Added Water under Chemicals
 * Changed "Corporate State" government to "Corporate" in presets
 * Fixed services not saving
+
+#### Beta 0.2
+* Initial release

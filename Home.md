@@ -1,5 +1,30 @@
 ## Changelog:
 
+#### Beta 0.5
+_New_
+* [New] Controlling faction field in station info
+* [New] Display icons next to systems and stations (for stations depending on type)
+* [New] If application is updated and default_commodities and default_presets files are older than the build-in data, they will be updated
+* [New] First character of system and station names are colored by the controlling faction in the station list
+* [New] Add categories to settings menu
+* [New] Allow binding hotkeys to setting commodity status and navigating the commodity list
+* [New] The ability to delete systems and stations
+* [New] Add button for pinning commodity window on-top
+* [New] More presets such as star classes and powers
+
+_Changes_
+* [Change] Split commodities.json and presets.json into default and user files, to allow auto-updating without overwriting user overrides/additions
+* [Change] Replace old station list with new tree-type list, systems and stations are separate entities
+* [Change] Only display name of selected system or station, instead of System > Station
+* [Change] Internal restructuring
+* [Change] Do not write entire settings object to file now only saves values, and only if non-default
+* [Change] Turned settings button into an icon next to info button
+* [Change] Add more info to about window & improve presentation slightly
+
+_Fixes_
+* [Fix] Commodity window not working at all
+* [Fix] Settings 'Play Intro', 'Close Add System Dialog...' and 'Auto Update Station List' not actually saving the new state
+
 #### Beta 0.4
 * [New] Display name of selected station above detail panel
 * [New] Selected station is highlighted in the station list

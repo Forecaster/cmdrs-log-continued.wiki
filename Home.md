@@ -1,5 +1,9 @@
 ### Changelog
 
+#### Beta 0.6
+* [New] Captains Journal
+* [New] Date format setting (see wiki page about formatting)
+
 #### Beta 0.5.1
 * [New] Confirmation dialog when deleting systems/stations
 * [New] Settings for disabling confirmation dialog for deleting systems/stations (Defaults to enabled)

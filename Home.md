@@ -1,8 +1,13 @@
 ### Changelog
 
+#### Beta 0.6.1
+* [Change] When saving after editing a journal entry the time is now not updated if the time stamp cannot be parsed.
+* [Change] The title field now displays "Log Entry" when empty instead of "Title" since that is the default title.
+
 #### Beta 0.6
-* [New] Captains Journal
-* [New] Date format setting (see wiki page about formatting)
+* [New] Commanders Journal
+* [New] Date format setting (see [wiki page](https://github.com/Forecaster/cmdrs-log-continued/wiki/Date-Format) about formatting)
+* [New] Use in-game year setting
 
 #### Beta 0.5.1
 * [New] Confirmation dialog when deleting systems/stations
